@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, request, jsonify
 from transformers import BlipProcessor, BlipForConditionalGeneration, pipeline
 from PIL import Image
